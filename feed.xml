@@ -1395,5 +1395,25 @@ AI Generated</description>
     <psc:chapter start="00:03:46.000" title="Your project this week"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Plyometrics (Ep. 71): Strong Isn't Fast — Convert It</title>
+ <description>Plyometrics is the bridge between the strength you built and the vertical jump you actually get — Road to 40 Inches, Part 3 tackles the speed conversion problem: force that arrives after the takeoff window doesn't count. Devon lays out the speed ladder (loaded jumps, low depth jumps, max approach jumps), the impulse physics behind it, and a four-week test to measure your conversion gap.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/plyometrics-ep-71-strong-isnt-fast-convert-it-2026-11-22-130.mp3?v=4" length="2372837" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-1c14d9f5-9b25-433a-a236-4d4367147112</guid>
+ <pubDate>Sun, 22 Nov 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>249</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:20.000" title="The lesson: strength must arrive on time"/>
+    <psc:chapter start="00:00:55.000" title="Engine vs transmission"/>
+    <psc:chapter start="00:01:43.000" title="Physics of Jumping"/>
+    <psc:chapter start="00:02:07.000" title="The Speed Ladder"/>
+    <psc:chapter start="00:03:03.000" title="Dunk Myth vs Verdict"/>
+    <psc:chapter start="00:03:16.000" title="Your Project: The Conversion Ladder"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
