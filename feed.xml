@@ -1415,5 +1415,24 @@ AI Generated</description>
     <psc:chapter start="00:03:16.000" title="Your Project: The Conversion Ladder"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Jump Training (Ep. 72): The Skill Inches You're Leaving Behind</title>
+ <description>Jump training built the engine — Road to 40 Inches, Part 4 is about the skill layer: your approach is a sequence (gather, plant, swing, takeoff point), and a broken link leaks inches your legs already paid for. Devon covers the takeoff-distance sweet spot nobody talks about, the plant step as an exchange desk for momentum, and a scored practice session that tells you exactly how many inches your technique is costing you.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/jump-training-ep-72-the-skill-inches-youre-leaving-behind-2026-11-23-130.mp3?v=4" length="2485541" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-5c7e7033-b3fd-4f92-bf6d-11e0d409c572</guid>
+ <pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>259</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:15.000" title="The lesson: skill is a sequence"/>
+    <psc:chapter start="00:01:18.000" title="Takeoff distance: the missing link"/>
+    <psc:chapter start="00:01:46.000" title="Physics of Jumping"/>
+    <psc:chapter start="00:03:09.000" title="Dunk Myth vs Verdict"/>
+    <psc:chapter start="00:03:25.000" title="Your Project: The Skill Score Session"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
