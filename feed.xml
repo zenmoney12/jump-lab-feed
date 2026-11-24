@@ -1434,5 +1434,24 @@ AI Generated</description>
     <psc:chapter start="00:03:25.000" title="Your Project: The Skill Score Session"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Vertical Jump Training (Ep. 73): The 12-Month Map to 40 Inches</title>
+ <description>Vertical jump training only compounds when the year is sequenced — Road to 40 Inches, Part 5 closes the series with the 12-month map: four twelve-week blocks in order (strength foundation, speed conversion, skill layer, peak), each ending with an honest test, plus how to keep the map alive when life interrupts it.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/vertical-jump-training-ep-73-the-12-month-map-to-40-inches-2026-11-24-130.mp3?v=4" length="2263781" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-b936ab84-efa0-42ad-966b-c99ba7dd2c99</guid>
+ <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>237</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:18.000" title="The lesson: sequence beats pile-up"/>
+    <psc:chapter start="00:00:50.000" title="The four blocks, plainly"/>
+    <psc:chapter start="00:02:19.000" title="Physics of Jumping"/>
+    <psc:chapter start="00:02:58.000" title="Dunk Myth vs Verdict"/>
+    <psc:chapter start="00:03:11.000" title="Your Project: The Four-Block Year"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
