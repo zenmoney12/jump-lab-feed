@@ -1453,5 +1453,24 @@ AI Generated</description>
     <psc:chapter start="00:03:11.000" title="Your Project: The Four-Block Year"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Dunk Training (Ep. 74): Squat Before You Jump, Hip Thrusts Did Nothing</title>
+ <description>Dunk training meets a single-study test: in a Frontiers in Physiology randomized crossover of twenty male collegiate basketball players, a back-squat primer — four sets of three at eighty percent, eight minutes of rest — beat both a matched hip-thrust primer and a control warm-up on the countermovement jump and the approach vertical jump, while the hip thrust beat the control on nothing. Devon reads the study properly, carries its caveats on air, and reconciles it with the show's Ep. 43 correction that demoted priming to a garnish: this primer earns its slot only if it wins in your own numbers.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/dunk-training-ep-74-squat-before-you-jump-hip-thrusts-did-nothing-2026-11-25-130.mp3?v=4" length="2293301" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-4cf3deb9-6836-4b7e-a1fd-9710773b7c0f</guid>
+ <pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>237</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:25.000" title="The lesson: squat first, the hip thrust did nothing"/>
+    <psc:chapter start="00:01:02.000" title="Inside the study: twenty players, three conditions"/>
+    <psc:chapter start="00:01:54.000" title="Physics of jumping: the eight-minute trade"/>
+    <psc:chapter start="00:02:16.000" title="The caveats we owe you"/>
+    <psc:chapter start="00:03:02.000" title="Your project: The Squat-First Primer"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
