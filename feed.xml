@@ -1472,5 +1472,24 @@ AI Generated</description>
     <psc:chapter start="00:03:02.000" title="Your project: The Squat-First Primer"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Vertical Jump Training (Ep. 75): The 5'11" Jumper Who Cleared 2.40m</title>
+ <description>Vertical jump training through the jumper who refused the obvious excuse: Stefan Holm, five foot eleven, won Olympic high jump gold in Athens and cleared two metres forty indoors — fifty-nine centimetres over his own head. Devon breaks down what a dunk athlete steals from him: approach speed converted through a stiff single-leg plant, strength that feels worse for months before it jumps higher, and plyometrics dosed year by year instead of all at once.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/vertical-jump-training-ep-75-the-511-jumper-who-cleared-240m-2026-11-26-130.mp3?v=4" length="2071325" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-94b41851-de2b-4e88-82b7-dded38a67271</guid>
+ <pubDate>Thu, 26 Nov 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>218</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:43.000" title="Who Stefan Holm is"/>
+    <psc:chapter start="00:01:24.000" title="The strength that felt like a step back"/>
+    <psc:chapter start="00:01:47.000" title="Physics of Jumping: the plant is a pole"/>
+    <psc:chapter start="00:02:21.000" title="Dunk myth vs verdict: you need height"/>
+    <psc:chapter start="00:02:59.000" title="Your project: the Holm Conversion Check"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
