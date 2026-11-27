@@ -1491,5 +1491,24 @@ AI Generated</description>
     <psc:chapter start="00:02:59.000" title="Your project: the Holm Conversion Check"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Jump Training (Ep. 76): At 39, the 5'9" Dunker Beat McClung</title>
+ <description>Jump training through the dunker who refused the expiry date: Dengxing Chen, five foot nine and thirty-nine years old, beat three-time NBA Slam Dunk Contest champion Mac McClung at the Dunkman World Championship in Atlanta. Devon breaks down what actually lasts — elevation matters, but a dunk contest is a skill test under pressure, and Chen's nearly two decades of rehearsed skill, protected plant, and patience are the real story for any plateaued jumper.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/jump-training-ep-76-at-39-the-59-dunker-beat-mcclung-2026-11-27-130.mp3?v=4" length="3131141" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-94053b7b-94d3-47cd-8381-39488e9b12a3</guid>
+ <pubDate>Fri, 27 Nov 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>328</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:59.000" title="Who Dengxing Chen is"/>
+    <psc:chapter start="00:01:47.000" title="The night he beat McClung"/>
+    <psc:chapter start="00:02:39.000" title="Physics of Jumping: impulse per kilo"/>
+    <psc:chapter start="00:03:12.000" title="Dunk myth: a young man's game"/>
+    <psc:chapter start="00:04:27.000" title="Your project: the Chen Skill Score"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
