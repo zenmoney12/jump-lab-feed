@@ -1510,5 +1510,24 @@ AI Generated</description>
     <psc:chapter start="00:04:27.000" title="Your project: the Chen Skill Score"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Dunk Training (Ep. 77): Why the Greatest Contest Dunks Win on Control</title>
+ <description>Dunk training through the greatest dunk contest performances ever: Vince Carter's perfect night in Oakland in 2000, Michael Jordan versus Dominique Wilkins in Chicago in 1988, Zach LaVine versus Aaron Gordon in Toronto in 2016, and Mac McClung's three straight titles. Devon breaks down why every iconic contest dunk is a control problem, not just a vertical problem, and gives you a scored test to build that control on the bounce you already have.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/dunk-training-ep-77-why-the-greatest-contest-dunks-win-on-control-2026-11-28-130.mp3?v=4" length="3421373" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-65248e1d-cdf0-49ed-8d1e-6f89486933be</guid>
+ <pubDate>Sat, 28 Nov 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>363</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:53.000" title="Vince Carter, 2000: the perfect night"/>
+    <psc:chapter start="00:01:45.000" title="Jordan vs Wilkins, 1988: the free-throw line"/>
+    <psc:chapter start="00:02:35.000" title="LaVine vs Gordon, 2016: the duel"/>
+    <psc:chapter start="00:03:27.000" title="Physics of Jumping: the window at the top"/>
+    <psc:chapter start="00:04:52.000" title="Your project: the Three-Control Test"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
