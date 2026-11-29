@@ -1529,5 +1529,24 @@ AI Generated</description>
     <psc:chapter start="00:04:52.000" title="Your project: the Three-Control Test"/>
   </psc:chapters>
 </item>
+<item>
+ <title>First Dunk (Ep. 78): You Can Already Dunk — It's Skill, Not Inches</title>
+ <description>First Dunk training for the rim-grab plateau: if your wrist reaches the rim on a full approach, you can already dunk — the last few inches are a skill problem, not a vertical problem. Devon runs the standing-vs-approach diagnosis that sorts a skill gap from a real vertical gap, then lays out the lob ladder that turns wrist-at-the-rim into a first dunk.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/first-dunk-ep-78-you-can-already-dunk-its-skill-not-inches-2026-11-29-130.mp3?v=4" length="4377677" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-37746971-62bb-417f-9ac3-8d275603c15d</guid>
+ <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>219</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:55.000" title="The honest diagnosis: standing touch vs approach touch"/>
+    <psc:chapter start="00:01:31.000" title="Physics of jumping: trading speed for height"/>
+    <psc:chapter start="00:01:48.000" title="The first-dunk ladder: tennis ball to full ball"/>
+    <psc:chapter start="00:02:14.000" title="Dunk myth: grabbing the rim means you're close"/>
+    <psc:chapter start="00:02:59.000" title="Your project this week: the Two-Touch Test"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
