@@ -1492,7 +1492,7 @@ AI Generated</description>
   </psc:chapters>
 </item>
 <item>
- <title>Jump Training (Ep. 76): At 39, the 5'9" Dunker Beat McClung</title>
+ <title>Jump Training (Ep. 76): At 39, Dengxing Chen Beat McClung</title>
  <description>Jump training through the dunker who refused the expiry date: Dengxing Chen, five foot nine and thirty-nine years old, beat three-time NBA Slam Dunk Contest champion Mac McClung at the Dunkman World Championship in Atlanta. Devon breaks down what actually lasts — elevation matters, but a dunk contest is a skill test under pressure, and Chen's nearly two decades of rehearsed skill, protected plant, and patience are the real story for any plateaued jumper.
 
 AI Generated</description>
@@ -1548,5 +1548,25 @@ AI Generated</description>
     <psc:chapter start="00:02:59.000" title="Your project this week: the Two-Touch Test"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Dunk Training (Ep. 79): Cam Hazzard — Every New Dunk Trains a New Skill</title>
+ <description>Dunk training meets a brand-new champion. Cam Hazzard — six foot two, from Abilene Christian University — won the inaugural Dunkman World Championship in Atlanta, beating Dengxing Chen in the final and posting the season's highest score, a nine point nine one, in the semifinal, about thirteen months after he had never entered a dunk competition. The lesson isn't his bounce. It's his bag: every new dunk is a new motor problem, and building variety on purpose is skill training a plateaued dunker can copy with a simple ladder.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/dunk-training-ep-79-every-new-dunk-trains-a-new-skill-2026-11-30-130.mp3?v=4" length="2056541" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-8a23e95d-f1f7-4bb5-9c99-01bb51e0cecb</guid>
+ <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>218</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:05.000" title="Meet Cam Hazzard"/>
+    <psc:chapter start="00:00:40.000" title="Every new dunk is a new skill"/>
+    <psc:chapter start="00:01:32.000" title="Physics of jumping: the air-time budget"/>
+    <psc:chapter start="00:02:50.000" title="Your project: The Variety Ladder"/>
+    <psc:chapter start="00:03:23.000" title="Close and tomorrow's episode"/>
+  </psc:chapters>
+</item>
+
 </channel>
 </rss>
