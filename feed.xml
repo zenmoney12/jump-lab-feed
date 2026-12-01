@@ -1568,5 +1568,26 @@ AI Generated</description>
   </psc:chapters>
 </item>
 
+<item>
+ <title>Dunk Training (Ep. 80): Vince Carter — Power Off Two Feet</title>
+ <description>Vertical jump training through Vince Carter's career: the greatest in-game dunker ever didn't beat gravity — he owned the peak of the jump, arriving organised off a hard two-foot plant with the finish already chosen. This episode breaks down the 2000 contest, the Olympic dunk over Frederic Weis, and the reinvention that kept him employed for 22 seasons, then gives you the Two-Foot Power Plant to steal the plant and the peak control.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/dunk-training-ep-80-vince-carter-power-off-two-feet-2026-12-01-130.mp3?v=4" length="2301893" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-bc8589e9-08ce-46e2-8a88-3b515ebf5b67</guid>
+ <pubDate>Tue, 01 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>241</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:38.000" title="The lesson: own the peak"/>
+    <psc:chapter start="00:01:05.000" title="The tape: the 2000 contest and the dunk over Weis"/>
+    <psc:chapter start="00:01:43.000" title="Physics of jumping: your air-time budget"/>
+    <psc:chapter start="00:02:10.000" title="The honest counterweight: genetics and reinvention"/>
+    <psc:chapter start="00:02:46.000" title="Dunk myth vs verdict: a young man's game?"/>
+    <psc:chapter start="00:03:07.000" title="Your project: the Two-Foot Power Plant"/>
+  </psc:chapters>
+</item>
+
 </channel>
 </rss>
