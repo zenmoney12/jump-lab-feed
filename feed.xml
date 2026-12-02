@@ -1588,6 +1588,26 @@ AI Generated</description>
     <psc:chapter start="00:03:07.000" title="Your project: the Two-Foot Power Plant"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Dunk Training (Ep. 81): Jordan Kilganon Invented His Own Dunks</title>
+ <description>Dunk training through the career of Jordan Kilganon, the Canadian pro dunker from Sudbury who built a catalogue of original dunks — including the Lost and Found — by treating invention itself as deliberate practice. Devon breaks down the low-rim progression that started it all, the Scorpion credit beat Kilganon insists on, and why a new dunk decomposed into scored sub-skills is harder (and better) training than repeating dunks you can already land.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/dunk-training-ep-81-jordan-kilganon-invented-his-own-dunks-2026-12-02-130.mp3?v=4" length="1904213" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-b7a59acf-d025-4d28-a64e-e8dfcb364459</guid>
+ <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>201</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:24.000" title="The invention lesson"/>
+    <psc:chapter start="00:00:53.000" title="From low rims in Sudbury"/>
+    <psc:chapter start="00:01:18.000" title="The Scorpion and the Lost and Found"/>
+    <psc:chapter start="00:01:50.000" title="Physics of jumping: the air-time budget"/>
+    <psc:chapter start="00:02:27.000" title="Your project: The Invention Ladder"/>
+  </psc:chapters>
+</item>
+
 
 </channel>
 </rss>
