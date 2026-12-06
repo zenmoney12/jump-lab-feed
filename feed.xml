@@ -1668,5 +1668,25 @@ AI Generated</description>
     <psc:chapter start="00:03:29.000" title="Your Project This Week: The Rehearsal Ladder"/>
   </psc:chapters>
 </item>
+
+<item>
+ <title>Dunk Training (Ep. 85): Jordan Southerland Proves One Foot Is Enough</title>
+ <description>Dunk training through the career of Jordan Southerland, the One Foot God — the six-foot-three professional dunker from Marietta, Georgia who first dunked at fourteen and has spent more than a decade doing two-foot dunks off a single plant. Devon breaks down why a one-foot takeoff is a different mechanism rather than a defective two-foot jump, what Southerland's all-state high jump background has to do with it, and how to find out which takeoff you should actually be training.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/dunk-training-ep-85-jordan-southerland-proves-one-foot-is-enough-2026-12-06-130.mp3?v=4" length="5089037" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-84d44ddd-2512-4dd7-9ff3-d616efff1f31</guid>
+ <pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>254</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:23.000" title="The Lesson: Test Both Takeoffs"/>
+    <psc:chapter start="00:00:59.000" title="The High Jump Roots"/>
+    <psc:chapter start="00:01:36.000" title="Physics of Jumping: Speed Into Height"/>
+    <psc:chapter start="00:02:35.000" title="Dunk Myth vs Verdict"/>
+    <psc:chapter start="00:03:22.000" title="Your Project This Week: The One-Foot Audit"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
