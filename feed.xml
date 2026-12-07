@@ -1688,5 +1688,25 @@ AI Generated</description>
     <psc:chapter start="00:03:22.000" title="Your Project This Week: The One-Foot Audit"/>
   </psc:chapters>
 </item>
+
+<item>
+ <title>Vertical Jump Training (Ep. 86): Aaron Gordon Creates Finishes at Full Speed</title>
+ <description>Vertical jump training through Aaron Gordon's career: how the two-time Slam Dunk Contest runner-up turned contest creativity — the spinning-mascot 360 and the seated under-both-legs dunk in Toronto in 2016 — into championship in-game finishing as Denver's cutter, and how a plateaued dunker builds the same finish window at game speed. Devon breaks down the physics of impulse under a deadline and gives a scored test that separates clean-gym height from game-speed finishing.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/vertical-jump-training-ep-86-aaron-gordon-creates-finishes-at-full-speed-2026-12-07-130.mp3" length="5762957" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-256ec7e2-dd78-4d3a-a7c6-8ccde650a088</guid>
+ <pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>288</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:42.000" title="The finish window lesson"/>
+    <psc:chapter start="00:01:24.000" title="From contest guy to Denver cutter"/>
+    <psc:chapter start="00:02:30.000" title="Physics of jumping: impulse under a deadline"/>
+    <psc:chapter start="00:03:19.000" title="Build your finish window"/>
+    <psc:chapter start="00:03:58.000" title="Your project: the Finish Window Test"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
