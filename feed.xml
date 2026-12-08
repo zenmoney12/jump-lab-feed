@@ -1708,5 +1708,25 @@ AI Generated</description>
     <psc:chapter start="00:03:58.000" title="Your project: the Finish Window Test"/>
   </psc:chapters>
 </item>
+
+<item>
+ <title>Dunk Training (Ep. 87): Taurian "Air Up There" Fontenette and the 720 That Changed Dunking</title>
+ <description>Dunk training through a legend we just lost: Taurian Fontenette — Air Up There, Mr. 720 — passed away last month at forty-three, and this Study the Greats episode honours him by teaching what he proved. Devon breaks down the rotation mechanics behind the first widely documented 720 dunk in a game (Houston, 2006): rotation is loaded at takeoff, not created in the air, and early rim spotting is the control skill that turns a blind spin into a finish — with an honest progression any dunker can climb toward a 360.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/dunk-training-ep-87-taurian-fontenette-and-the-720-that-changed-dunking-2026-12-08-130.mp3" length="5535917" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-73fc9a56-882f-4265-a059-c780d3836df0</guid>
+ <pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>277</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:30.000" title="The Lesson: Rotation Is Decided on the Ground"/>
+    <psc:chapter start="00:01:16.000" title="From a Chemical Plant to the AND1 Roster"/>
+    <psc:chapter start="00:02:22.000" title="Physics of Jumping: Spin Is Bought at Takeoff"/>
+    <psc:chapter start="00:02:50.000" title="Dunk Myth vs Verdict: Freak Hang Time"/>
+    <psc:chapter start="00:03:39.000" title="Your Project This Week: The Spot-and-Spin Ladder"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
