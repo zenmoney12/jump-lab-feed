@@ -1728,5 +1728,25 @@ AI Generated</description>
     <psc:chapter start="00:03:39.000" title="Your Project This Week: The Spot-and-Spin Ladder"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Dunk Training (Ep. 88): Jason Richardson's One-Time Dunk Is the Blueprint</title>
+ <description>Dunk training through the story of Jason Richardson — the back-to-back Slam Dunk Contest champion (2002, 2003) whose 2003 winning dunk worked exactly once in his life. The lesson: an advanced dunk is built by decomposing it into a lob, a transfer, and a finish, mastering each piece until it's automatic, and only then stacking them.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/dunk-training-ep-88-jason-richardsons-one-time-dunk-is-the-blueprint-2026-12-09-130.mp3" length="6021197" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-6621cef6-061b-4d05-bb76-3fb9d19521c0</guid>
+ <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>301</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:23.000" title="The lesson: decompose the dunk"/>
+    <psc:chapter start="00:01:05.000" title="The 2003 final: the dunk he had never made"/>
+    <psc:chapter start="00:02:19.000" title="Physics of Jumping: the transfer window"/>
+    <psc:chapter start="00:02:49.000" title="Dunk Myth vs Verdict: full attempts vs decomposition"/>
+    <psc:chapter start="00:04:09.000" title="Your Project This Week: The Richardson Ladder"/>
+  </psc:chapters>
+</item>
+
 </channel>
 </rss>
