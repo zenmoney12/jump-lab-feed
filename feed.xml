@@ -2,16 +2,16 @@
 <rss xmlns:psc="http://podlove.org/simple-chapters" version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
  xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
- <title>Dunk Lab</title>
+ <title>DunkLab</title>
  <description>Daily training for a higher vertical. Devon breaks down what actually adds inches — built around one 36-year-old athlete&apos;s road from a year-long plateau to a 40-inch vertical and advanced dunks. Disclosure: Devon is an AI-generated voice. The training content is researched for real athletes — check any medical concerns with a qualified professional.</description>
  <language>en</language>
- <itunes:author>Dunk Lab</itunes:author>
- <author>Dunk Lab</author>
+ <itunes:author>DunkLab</itunes:author>
+ <author>DunkLab</author>
  <itunes:owner>
- <itunes:name>Dunk Lab</itunes:name>
+ <itunes:name>DunkLab</itunes:name>
  <itunes:email>sistieric@gmail.com</itunes:email>
  </itunes:owner>
- <managingEditor>sistieric@gmail.com (Dunk Lab)</managingEditor>
+ <managingEditor>sistieric@gmail.com (DunkLab)</managingEditor>
  <itunes:category text="Sports">
  <itunes:category text="Basketball"/>
  </itunes:category>
@@ -23,7 +23,7 @@
  <itunes:image href="https://zenmoney12.github.io/jump-lab-feed/dunk-lab-cover-2026.jpg"/>
  <image>
  <url>https://zenmoney12.github.io/jump-lab-feed/dunk-lab-cover-2026.jpg</url>
- <title>Dunk Lab</title>
+ <title>DunkLab</title>
  <link>https://muse.ai/podcasts/feed/1324982050699948/009c3769-b6b7-4e36-8457-1bf06792b3ec</link>
  </image>
  <item>
