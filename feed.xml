@@ -1748,5 +1748,25 @@ AI Generated</description>
   </psc:chapters>
 </item>
 
+<item>
+ <title>Vertical Jump Training (Ep. 89): T-Dub Dunked Over People at Five Foot Nine</title>
+ <description>Vertical jump training through T-Dub — Terry Cournoyea, the five foot nine pro dunker whose signature Dubble Up cleared a standing person under the rim. This episode breaks down why dunking over people is a takeoff-placement skill, not just a height contest: a locked-in takeoff marker, a low gather through the final two steps, and a line that goes over the obstacle instead of around it.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/vertical-jump-training-ep-89-t-dub-dunked-over-people-at-five-foot-nine-2026-12-16-130.mp3" length="7305235" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-65e46f8e-0ed8-4ec6-8058-5a4218e82d1d</guid>
+ <pubDate>Wed, 16 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>365</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:28.000" title="The Dubble Up: takeoff placement is the whole trick"/>
+    <psc:chapter start="00:01:12.000" title="How a ninety-second clip changed the job"/>
+    <psc:chapter start="00:02:35.000" title="Physics of Jumping: your peak lands where your takeoff puts it"/>
+    <psc:chapter start="00:03:11.000" title="Dunk Myth vs Verdict: over a person is not just jumping higher"/>
+    <psc:chapter start="00:04:51.000" title="Your Project This Week: The Over, Not Around Test"/>
+  </psc:chapters>
+</item>
+
 </channel>
 </rss>
