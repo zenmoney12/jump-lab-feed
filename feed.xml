@@ -1768,5 +1768,24 @@ AI Generated</description>
   </psc:chapters>
 </item>
 
+<item>
+ <title>Jump Training (Ep. 90): Your Program Didn't Fail. It Was Just Too Short.</title>
+ <description>Vertical jump training, measured honestly: a 2026 systematic review pooled sixty-three randomized trials of plyometric training — four thousand, nine hundred and four athletes aged ten to nineteen — and the pattern that fell out was a staircase. Programs of ten to twenty-six weeks produced a jump effect roughly triple that of six-to-seven-week programs, while adding extra weekly sessions added nothing at all. This episode breaks down why program length, not weekly volume, is the lever — and what that means for a jumper who keeps switching programs at week six.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/jump-training-ep-90-your-program-didnt-fail-it-was-just-too-short-2026-12-17-130.mp3" length="6031315" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-34205c96-782b-485a-ba71-fce10ba7464a</guid>
+ <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>301</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:14.000" title="The claim: length, not volume"/>
+    <psc:chapter start="00:00:53.000" title="The sixty-three-trial staircase"/>
+    <psc:chapter start="00:02:04.000" title="Physics of Jumping: adaptation compounds"/>
+    <psc:chapter start="00:03:41.000" title="Dunk Myth vs Verdict: the six-week verdict"/>
+    <psc:chapter start="00:04:05.000" title="Your Project This Week: The Twelve-Week Stay"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
