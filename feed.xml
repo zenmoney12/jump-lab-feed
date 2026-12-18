@@ -1787,5 +1787,25 @@ AI Generated</description>
     <psc:chapter start="00:04:05.000" title="Your Project This Week: The Twelve-Week Stay"/>
   </psc:chapters>
 </item>
+
+<item>
+ <title>Dunk Training (Ep. 91): Michael Jordan's Glide Was Speed, Not Hang Time</title>
+ <description>Dunk training through Michael Jordan's glide: Jordan won the Slam Dunk Contest in nineteen eighty-seven and again in nineteen eighty-eight, beating Dominique Wilkins one hundred forty-seven to one hundred forty-five on a final free-throw-line dunk that scored a fifty. This episode breaks down why the famous hang was approach speed converted into flight distance — hang time is set by vertical height alone — and what a one-foot jumper can steal from Jordan's arrival speed and ball control.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/dunk-training-ep-91-michael-jordans-glide-was-speed-not-hang-time-2026-12-18-130.mp3" length="2628571" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-1432ac7c-aeeb-4d2b-8b65-e5beac68231f</guid>
+ <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>270</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:24.000" title="The claim: speed, not hang time"/>
+    <psc:chapter start="00:01:15.000" title="The scene: 1987 and 1988"/>
+    <psc:chapter start="00:02:06.000" title="Physics of Jumping: same clock, different geography"/>
+    <psc:chapter start="00:03:01.000" title="Dunk Myth vs Verdict: the float"/>
+    <psc:chapter start="00:03:35.000" title="Your Project This Week: The Glide Test"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
