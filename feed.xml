@@ -1807,5 +1807,24 @@ AI Generated</description>
     <psc:chapter start="00:03:35.000" title="Your Project This Week: The Glide Test"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Vertical Jump Training (Ep. 92): Viral Dunks Are Won in the Last Two Steps</title>
+ <description>Vertical jump training through viral dunks: Lab Reacts breaks down Vince Carter's Dunk of Death over Frédéric Weis and Mac McClung's 2025 three-peat to show that famous dunks are decided in the last two steps — and how to steal that approach for your own dunk training.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/vertical-jump-training-ep-92-viral-dunks-are-won-in-the-last-two-steps-2026-12-21-130.mp3" length="4472751" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-506b85c8-116e-470c-b122-ed9a7f1ae240</guid>
+ <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>224</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:19.000" title="The claim: won in the last two steps"/>
+    <psc:chapter start="00:00:57.000" title="Carter over Weis, Sydney 2000"/>
+    <psc:chapter start="00:01:25.000" title="McClung's three-peat, 2025"/>
+    <psc:chapter start="00:01:55.000" title="Physics of Jumping"/>
+    <psc:chapter start="00:03:00.000" title="Your Project This Week: The Three-Pause Test"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
