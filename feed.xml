@@ -1826,5 +1826,24 @@ AI Generated</description>
     <psc:chapter start="00:03:00.000" title="Your Project This Week: The Three-Pause Test"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Jump Training (Ep. 93): The Real Ceiling Is Fifty Inches — Not Sixty-Seven</title>
+ <description>Vertical jump records are a mess of different tests wearing the same name — this episode sorts them. Devon lines up the genuinely measured marks (Darius Clark's fifty-inch Guinness running leap, Isaiah Rivera's fifty point five tested at Dunk Camp, Keon Johnson's forty-eight-inch NBA Combine max) against the numbers that measure something else entirely: the sixty-seven-inch platform jump and Javier Sotomayor's high jump bar clearance. The takeaway: the real tested ceiling sits right around fifty inches, and knowing that makes your own progress look very different.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/jump-training-ep-93-the-real-ceiling-is-fifty-inches-not-sixty-seven-2026-12-23-130.mp3" length="5891631" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-95a036fd-2feb-465d-b1a0-293cc3c0765a</guid>
+ <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>294</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:26.000" title="The claim: reach, platform, or bar?"/>
+    <psc:chapter start="00:01:00.000" title="The real records: fifty is the neighbourhood"/>
+    <psc:chapter start="00:01:54.000" title="The sixty-seven-inch platform record"/>
+    <psc:chapter start="00:02:44.000" title="Physics of Jumping: the one-second clock"/>
+    <psc:chapter start="00:03:56.000" title="Your Project This Week: The Three-Number Audit"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
