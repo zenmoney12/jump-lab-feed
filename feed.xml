@@ -1845,5 +1845,24 @@ AI Generated</description>
     <psc:chapter start="00:03:56.000" title="Your Project This Week: The Three-Number Audit"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Dunk Training (Ep. 94): Guy Dupuy Went Between the Legs Over a Car</title>
+ <description>Dunk training with Guy Dupuy: the French Frequent Flyer's between-the-legs dunk is a timing dunk, not a height dunk — how his first-try repeatability was built, and the transfer-window test that tells you whether the dunk is ready.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/dunk-training-ep-94-guy-dupuy-went-between-the-legs-over-a-car-2026-12-25-130.mp3" length="5678511" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-10e85dc2-1094-42c9-9239-4810ec912171</guid>
+ <pubDate>Fri, 25 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>284</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open"/>
+    <psc:chapter start="00:00:23.000" title="The claim: the transfer window at the peak"/>
+    <psc:chapter start="00:01:10.000" title="Who is Guy Dupuy: the Frequent Flyer"/>
+    <psc:chapter start="00:01:35.000" title="The results: fifty-three points and The Dunk King"/>
+    <psc:chapter start="00:02:46.000" title="Physics of Jumping: the still point"/>
+    <psc:chapter start="00:03:47.000" title="Your Project This Week: The Transfer Window Test"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
