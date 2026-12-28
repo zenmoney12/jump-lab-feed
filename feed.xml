@@ -1864,5 +1864,24 @@ AI Generated</description>
     <psc:chapter start="00:03:47.000" title="Your Project This Week: The Transfer Window Test"/>
   </psc:chapters>
 </item>
+<item>
+ <title>Vertical Jump Training (Ep. 95): The Windmill Starts on the Ground</title>
+ <description>Vertical jump training applied to the windmill dunk: why the famous circle is a sequencing skill that starts at the plant — not a height problem — and the four-stage ladder athletes use to build it, from a stock one-handed dunk with room to spare to the full windmill at regulation height.
+
+AI Generated</description>
+ <enclosure url="https://zenmoney12.github.io/jump-lab-feed/audio/vertical-jump-training-ep-95-the-windmill-starts-on-the-ground-2026-12-28-130.mp3" length="4896525" type="audio/mpeg"/>
+ <guid isPermaLink="false">ep-bcda1158-1ccb-4975-bd46-b73afb09fbe8</guid>
+ <pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+ <itunes:duration>245</itunes:duration>
+ 
+  <psc:chapters version="1.2">
+    <psc:chapter start="00:00:00.000" title="Cold open — the windmill is won on the ground"/>
+    <psc:chapter start="00:01:03.000" title="Stage one: the entry ticket"/>
+    <psc:chapter start="00:01:18.000" title="Stage two: the half circle"/>
+    <psc:chapter start="00:02:03.000" title="Physics of jumping: a fixed window"/>
+    <psc:chapter start="00:02:22.000" title="Dunk myth vs verdict: height first?"/>
+    <psc:chapter start="00:03:13.000" title="Your project this week: The Early Circle Test"/>
+  </psc:chapters>
+</item>
 </channel>
 </rss>
